@@ -18,6 +18,8 @@ and it contains none of their firmware.
 
 **Keychain board** (sold as a mini LED "wave" / hourglass keychain)
 
+The exact board used here: https://s.click.aliexpress.com/e/_mMlftST (affiliate link).
+
 | Part | Detail |
 |---|---|
 | MCU | WCH CH32V203C8T6 (RISC-V, LQFP-48) |
