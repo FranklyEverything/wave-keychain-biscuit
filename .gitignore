@@ -1,0 +1,11 @@
+# toolchains and frameworks (downloaded, see README)
+tools/
+.pio/
+# build output
+ch32-fw/build/
+ch32-fw/*.ld
+# firmware images: the Biscuit firmware is not ours to redistribute, and a flash dump holds pairing keys
+backups/
+*.bin
+__pycache__/
+photos/logo_sheet.png
